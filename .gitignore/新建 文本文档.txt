@@ -1,0 +1,9 @@
+# 环境变量文件（以后放 API key 就放这里，不进仓库）
+.env
+
+# Python 运行时产生的缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
